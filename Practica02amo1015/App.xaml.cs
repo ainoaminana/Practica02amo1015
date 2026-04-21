@@ -8,6 +8,7 @@ namespace Practica02amo1015
         {
             InitializeComponent();
 
+            // Empezamos en Login
             MainPage = new NavigationPage(new LoginPage());
         }
     }

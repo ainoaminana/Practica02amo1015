@@ -1,0 +1,13 @@
+<ContentPage
+    x:Class="Practica02amo1015.Views.DetalleAnimalPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Detalles del animal">
+
+    <VerticalStackLayout Padding="20">
+        <Label Text="Detalles del animal"
+               FontSize="24"
+               HorizontalOptions="Center" />
+    </VerticalStackLayout>
+
+</ContentPage>

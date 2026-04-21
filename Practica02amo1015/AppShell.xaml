@@ -3,13 +3,19 @@
     x:Class="Practica02amo1015.AppShell"
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-    xmlns:local="clr-namespace:Practica02amo1015"
-    Shell.FlyoutBehavior="Disabled"
-    Title="Practica02amo1015">
+    xmlns:views="clr-namespace:Practica02amo1015.Views">
 
-    <ShellContent
-        Title="Home"
-        ContentTemplate="{DataTemplate local:MainPage}"
-        Route="MainPage" />
+    <!-- Menú lateral -->
+    <FlyoutItem Title="Inicio" FlyoutDisplayOptions="AsSingleItem">
+        <ShellContent Title="Home" ContentTemplate="{DataTemplate views:HomePage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Galería">
+        <ShellContent Title="Animales" ContentTemplate="{DataTemplate views:GaleriaPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Configuración">
+        <ShellContent Title="Opciones" ContentTemplate="{DataTemplate views:ConfiguracionPage}" />
+    </FlyoutItem>
 
 </Shell>
